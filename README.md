@@ -171,5 +171,3 @@ Após selecionar o extrato PDF, o sistema gera automaticamente um arquivo Excel 
 **Fábio Oliveira**
 
 Estudante de Ciências Contábeis – FIPECAFI
-
-Python • Dados • Compliance • Automação
