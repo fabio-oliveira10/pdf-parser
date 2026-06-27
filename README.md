@@ -4,7 +4,6 @@ Aplicação desenvolvida em Python para automatizar a leitura de extratos intern
 
 O projeto foi criado para reduzir atividades manuais de conferência e consolidação de dados, transformando informações presentes no extrato em uma estrutura organizada para análise e acompanhamento patrimonial.
 
----
 
 ## Visão Geral
 
@@ -12,7 +11,6 @@ A aplicação processa extratos internacionais do BTG Pactual, identifica os ati
 
 Ao final da execução, é gerado um arquivo Excel consolidado contendo as informações extraídas e os cálculos realizados.
 
----
 
 ## Escopo Atual
 
@@ -22,7 +20,6 @@ As regras de leitura e validação foram construídas especificamente para esse 
 
 Outros modelos de extrato podem exigir adaptações na lógica de extração.
 
----
 
 ## Funcionalidades
 
@@ -51,7 +48,6 @@ Outros modelos de extrato podem exigir adaptações na lógica de extração.
 - Mensagens de sucesso, alerta e erro
 - Utilização simples para usuários não técnicos
 
----
 
 ## Fluxo da Aplicação
 
@@ -77,7 +73,6 @@ Consolidação dos Dados
 Geração do Excel
 ```
 
----
 
 ## Tecnologias Utilizadas
 
@@ -90,7 +85,6 @@ Geração do Excel
 | Tkinter | Interface gráfica |
 | XlsxWriter | Geração do arquivo Excel |
 
----
 
 ## Estrutura das Informações Geradas
 
@@ -114,7 +108,6 @@ Além disso, também são extraídos indicadores patrimoniais presentes no extra
 - Net Change in Portfolio Value
 - Ending Account Value
 
----
 
 ## Regras de Validação
 
@@ -126,7 +119,6 @@ Durante a extração dos dados, algumas validações são realizadas para reduzi
 - Tratamento de falhas na consulta da PTAX
 - Verificação da consistência dos dados extraídos
 
----
 
 ## Desafios Resolvidos
 
@@ -136,7 +128,6 @@ Durante a extração dos dados, algumas validações são realizadas para reduzi
 - Aplicação de regras de validação para aumentar a confiabilidade dos dados
 - Consolidação automática das informações em Excel
 
----
 
 ## Como Executar
 
@@ -154,7 +145,6 @@ python extrator.py
 
 Após selecionar o extrato PDF, o sistema gera automaticamente um arquivo Excel consolidado na mesma pasta do documento original.
 
----
 
 ## Possíveis Evoluções
 
@@ -164,7 +154,6 @@ Após selecionar o extrato PDF, o sistema gera automaticamente um arquivo Excel 
 - [ ] Registro de logs de processamento
 - [ ] Dashboard de acompanhamento patrimonial
 
----
 
 ## Autor
 
